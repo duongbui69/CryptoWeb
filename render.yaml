@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: crypto-backend
+    runtime: java
+    rootDir: backend
+    buildCommand: chmod +x mvnw && ./mvnw clean package
+    startCommand: java -jar target/*.jar
